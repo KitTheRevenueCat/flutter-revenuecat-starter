@@ -133,6 +133,18 @@ If intent rate is low → paywall messaging or timing problem.
 
 ---
 
+### When does a conversion become a paying subscriber?
+
+A successful purchase can start a free trial. Count it in the paywall funnel above. To measure paid acquisition, follow the same install cohort through its trial window and count unique customers with a first successful charge. Reconcile trial conversions against billing records, since a charge can happen while the app is closed. Exclude restores and renewals from first charges.
+
+For example, take 1,000 new installs with 400 unique paywall viewers. Suppose 80 people start a trial, 32 of those make a first payment, and 8 others buy immediately. With one view and one purchase event per person, all within a fixed observation window:
+
+- Paywall success rate is (80 + 8) / 400 = 22%.
+- Trial-to-paid conversion is 32 / 80 = 40%.
+- Install-to-paid conversion is (32 + 8) / 1,000 = 4%.
+
+At $800 acquisition spend for those installs, cost per new payer is $800 / 40 = $20. Keep immature trial cohorts separate until their observation window closes.
+
 ## Wiring It In
 
 Replace the `print` stubs in `ConversionTracker` with your analytics provider:
